@@ -1,0 +1,862 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <meta name="description" content="Ever Maria — travesti, coordenadora e filósofa. À frente do FONATRANS-SP e fundadora do Instituto Transverso. Registro documentado da trajetória: seminários coordenados, mesas e falas públicas, com provas." />
+    <title>Ever Maria — Travesti, coordenadora e filósofa · Registro de trajetória</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,600&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #faf4e8;
+        --bg-deep: #17100a;
+        --bg-deep-2: #241708;
+        --panel: #fffdf8;
+        --panel-2: #f3e9d7;
+        --ink: #221305;
+        --ink-soft: #57432a;
+        --on-deep: #f8edd8;
+        --on-deep-soft: #d9c39c;
+        --gold: #b97e10;
+        --gold-bright: #e8a91c;
+        --pink: #e2638f;
+        --pink-deep: #c2437a;
+        --blue: #2f9fd8;
+        --blue-soft: #a5dcf5;
+        --pink-soft: #f6c3d4;
+        --line: #e0d0b4;
+        --line-deep: #453218;
+        --shadow: 0 18px 40px rgba(58, 36, 4, .16);
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          color-scheme: dark;
+          --bg: #17100a;
+          --bg-deep: #0f0a05;
+          --bg-deep-2: #1d1206;
+          --panel: #241a10;
+          --panel-2: #2c2011;
+          --ink: #f8edd8;
+          --ink-soft: #d3ba93;
+          --on-deep: #f8edd8;
+          --on-deep-soft: #d9c39c;
+          --gold: #e8a91c;
+          --gold-bright: #f2bc3c;
+          --pink: #f08bb0;
+          --pink-deep: #f08bb0;
+          --blue: #7ccdf2;
+          --blue-soft: #a5dcf5;
+          --pink-soft: #f6c3d4;
+          --line: #453218;
+          --line-deep: #453218;
+          --shadow: 0 18px 40px rgba(0, 0, 0, .5);
+        }
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Archivo", system-ui, sans-serif;
+        font-size: 1.0625rem;
+        line-height: 1.68;
+        -webkit-font-smoothing: antialiased;
+      }
+      ::selection { background: var(--gold-bright); color: #221305; }
+      a { color: inherit; }
+      a:focus-visible, button:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; border-radius: 4px; }
+      .serif { font-family: "DM Serif Display", Georgia, serif; font-weight: 400; }
+      .wrap { max-width: 1180px; margin: 0 auto; padding: 0 clamp(1.1rem, 4vw, 2.5rem); }
+
+      /* ---------- textura ancestral: losangos em SVG ---------- */
+      .weave {
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Cpath d='M28 6 L50 28 L28 50 L6 28 Z' fill='none' stroke='%23e8a91c' stroke-opacity='0.13' stroke-width='1.4'/%3E%3Ccircle cx='28' cy='28' r='3' fill='%23e8a91c' fill-opacity='0.13'/%3E%3C/svg%3E");
+      }
+
+      /* ---------- faixa trans ---------- */
+      .flagstripe { display: flex; height: 10px; }
+      .flagstripe span { flex: 1; }
+      .flagstripe .b { background: #5bcffa; } .flagstripe .p { background: #f5abb9; }
+      .flagstripe .w { background: #ffffff; } .flagstripe .k { background: #17100a; }
+      .flagstripe .r { background: #e03a31; } .flagstripe .y { background: #f7c948; }
+      .flagstripe .g { background: #2e9e5b; }
+
+      /* ---------- HERO ---------- */
+      .hero {
+        background: var(--bg-deep);
+        color: var(--on-deep);
+        position: relative;
+        overflow: hidden;
+      }
+      .hero .weave-layer { position: absolute; inset: 0; opacity: .9; pointer-events: none; }
+      .hero-inner {
+        position: relative;
+        display: grid;
+        grid-template-columns: 1.25fr .9fr;
+        gap: clamp(1.5rem, 4vw, 3.5rem);
+        align-items: center;
+        padding: clamp(2.2rem, 6vw, 4.5rem) 0 clamp(2.6rem, 6vw, 4rem);
+      }
+      .hero-eyebrow {
+        display: inline-flex; align-items: center; gap: .6rem;
+        font-size: .8rem; font-weight: 700; letter-spacing: .22em; text-transform: uppercase;
+        color: var(--gold-bright);
+        border: 1px solid var(--line-deep);
+        padding: .5rem .9rem; border-radius: 999px;
+        background: rgba(232, 169, 28, .07);
+      }
+      .hero-eyebrow::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--pink); box-shadow: 16px 0 0 var(--blue-soft); margin-right: 16px; }
+      h1.hero-name {
+        font-family: "DM Serif Display", Georgia, serif;
+        font-weight: 400;
+        font-size: clamp(4rem, 11.5vw, 8.6rem);
+        line-height: .92;
+        margin: .55rem 0 .2rem;
+        letter-spacing: .005em;
+      }
+      h1.hero-name em { font-style: italic; color: var(--gold-bright); }
+      .hero-phrase {
+        font-family: "DM Serif Display", Georgia, serif;
+        font-size: clamp(1.65rem, 4.2vw, 2.6rem);
+        line-height: 1.15;
+        margin: .4rem 0 1.1rem;
+      }
+      .hero-phrase .w-travesti { color: var(--pink-soft); }
+      .hero-phrase .w-coord { color: var(--gold-bright); }
+      .hero-phrase .w-filosofa { color: var(--blue-soft); font-style: italic; }
+      .hero-lede { color: var(--on-deep-soft); max-width: 34rem; font-size: 1.08rem; margin: 0 0 1.6rem; }
+      .hero-lede strong { color: var(--on-deep); }
+      .hero-ctas { display: flex; flex-wrap: wrap; gap: .8rem; margin-bottom: 1.8rem; }
+      .btn {
+        display: inline-flex; align-items: center; gap: .55rem;
+        min-height: 52px; padding: .8rem 1.5rem;
+        border-radius: 999px; font-weight: 800; font-size: 1rem;
+        text-decoration: none; border: 2px solid transparent;
+        transition: transform .18s ease, background .18s ease, color .18s ease;
+      }
+      .btn:active { transform: scale(.97); }
+      .btn-gold { background: var(--gold-bright); color: #221305; }
+      .btn-gold:hover { background: #f5c04a; }
+      .btn-ghost { border-color: var(--on-deep-soft); color: var(--on-deep); background: transparent; }
+      .btn-ghost:hover { border-color: var(--on-deep); background: rgba(248, 237, 216, .08); }
+      .btn-pink { background: var(--pink-deep); color: #fff; }
+      @media (prefers-color-scheme: dark) { .btn-pink { color: #221305; background: var(--pink); } }
+      .btn-pink:hover { filter: brightness(1.08); }
+      .hero-roles { display: flex; flex-wrap: wrap; gap: .5rem .9rem; font-size: .92rem; color: var(--on-deep-soft); }
+      .hero-roles span { display: inline-flex; align-items: center; gap: .5rem; }
+      .hero-roles span::before { content: "◆"; color: var(--gold-bright); font-size: .6rem; }
+      .hero-roles a { color: var(--on-deep); font-weight: 700; text-decoration-color: var(--gold); text-underline-offset: 3px; padding: .35rem 0; }
+
+      .hero-photo { position: relative; justify-self: center; width: min(100%, 420px); }
+      .hero-photo .frame {
+        border-radius: 999px 999px 18px 18px;
+        overflow: hidden;
+        border: 3px solid var(--gold-bright);
+        box-shadow: 0 30px 60px rgba(0,0,0,.45);
+        aspect-ratio: 3 / 3.9;
+      }
+      .hero-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 18%; display: block; }
+      .hero-photo figcaption {
+        margin-top: .8rem; font-size: .85rem; color: var(--on-deep-soft); text-align: center; line-height: 1.45;
+      }
+      .hero-photo .badge-rot {
+        position: absolute; top: -14px; right: -6px;
+        background: var(--pink); color: #2b0a18;
+        font-weight: 900; font-size: .78rem; letter-spacing: .08em; text-transform: uppercase;
+        padding: .55rem .95rem; border-radius: 999px; transform: rotate(5deg);
+        box-shadow: var(--shadow);
+      }
+
+      /* ---------- letreiro ---------- */
+      .marquee-band { background: var(--gold-bright); color: #221305; overflow: hidden; border-block: 3px solid #221305; }
+      .marquee { display: flex; width: max-content; animation: marquee 30s linear infinite; }
+      .marquee p {
+        margin: 0; padding: .65rem 0; white-space: nowrap;
+        font-family: "DM Serif Display", Georgia, serif; font-size: 1.25rem;
+      }
+      .marquee p span { margin: 0 1.1rem; }
+      .marquee p i { font-style: normal; color: var(--pink-deep); }
+      @keyframes marquee { to { transform: translateX(-50%); } }
+      @media (prefers-reduced-motion: reduce) {
+        .marquee { animation: none; }
+        html { scroll-behavior: auto; }
+      }
+
+      /* ---------- seções ---------- */
+      section { padding: clamp(3.4rem, 8vw, 6rem) 0; }
+      .sec-head { max-width: 46rem; margin-bottom: clamp(1.8rem, 4vw, 2.8rem); }
+      .sec-kicker {
+        font-size: .8rem; font-weight: 800; letter-spacing: .24em; text-transform: uppercase;
+        color: var(--pink-deep); margin: 0 0 .6rem;
+        display: flex; align-items: center; gap: .7rem;
+      }
+      .sec-kicker::after { content: ""; height: 2px; width: 56px; background: var(--gold-bright); }
+      h2.sec-title {
+        font-family: "DM Serif Display", Georgia, serif; font-weight: 400;
+        font-size: clamp(2rem, 5vw, 3.1rem); line-height: 1.08; margin: 0 0 .7rem;
+      }
+      h2.sec-title em { font-style: italic; color: var(--gold); }
+      .sec-lede { color: var(--ink-soft); font-size: 1.1rem; margin: 0; }
+
+      /* citação em destaque — filosofia principal */
+      .philosophy-quote {
+        margin: 0 0 clamp(1.8rem, 4vw, 2.8rem);
+        background: var(--bg-deep); color: var(--on-deep);
+        border-radius: 20px; padding: clamp(1.7rem, 4vw, 2.6rem);
+        position: relative; overflow: hidden;
+      }
+      .philosophy-quote .qmark {
+        font-family: "DM Serif Display", Georgia, serif;
+        font-size: 4.6rem; line-height: .6; color: var(--gold-bright);
+        display: block; margin-bottom: 1rem;
+      }
+      .philosophy-quote blockquote { margin: 0; }
+      .philosophy-quote blockquote p {
+        font-family: "DM Serif Display", Georgia, serif;
+        font-size: clamp(1.25rem, 2.6vw, 1.6rem); line-height: 1.42; margin: 0 0 1rem;
+      }
+      .philosophy-quote blockquote p:last-of-type { margin-bottom: 0; }
+      .philosophy-quote blockquote p em { color: var(--gold-bright); }
+      .philosophy-quote figcaption {
+        margin-top: 1.4rem; padding-top: 1.1rem; border-top: 1px dashed var(--line-deep);
+        font-size: .95rem; color: var(--on-deep-soft);
+        display: flex; flex-wrap: wrap; gap: .8rem 1.4rem; align-items: center; justify-content: space-between;
+      }
+      .philosophy-quote figcaption .src { font-weight: 700; color: var(--on-deep); }
+
+      /* conceito */
+      .concept-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.1rem; }
+      .concept-card {
+        background: var(--panel); border: 1px solid var(--line); border-top: 6px solid var(--gold-bright);
+        border-radius: 14px; padding: 1.5rem 1.4rem 1.3rem; box-shadow: var(--shadow);
+      }
+      .concept-card:nth-child(2) { border-top-color: var(--pink); }
+      .concept-card:nth-child(3) { border-top-color: var(--blue); }
+      .concept-card h3 { font-family: "DM Serif Display", Georgia, serif; font-weight: 400; font-size: 1.45rem; margin: 0 0 .5rem; line-height: 1.2; }
+      .concept-card p { margin: 0; color: var(--ink-soft); font-size: .99rem; }
+      .concept-card .num {
+        font-family: "DM Serif Display", Georgia, serif; font-size: 2.4rem; line-height: 1;
+        color: var(--gold); display: block; margin-bottom: .6rem;
+      }
+      .concept-card:nth-child(2) .num { color: var(--pink-deep); }
+      .concept-card:nth-child(3) .num { color: var(--blue); }
+
+      /* quem é */
+      .about { background: var(--panel-2); border-block: 1px solid var(--line); }
+      .about-grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: clamp(1.6rem, 4vw, 3.2rem); align-items: start; }
+      .about-photo { position: relative; }
+      .about-photo .frame { border-radius: 18px; overflow: hidden; border: 3px solid var(--ink); box-shadow: 10px 10px 0 var(--pink); }
+      .about-photo img { width: 100%; display: block; aspect-ratio: 4/5; object-fit: cover; object-position: 50% 20%; }
+      .about-photo figcaption { font-size: .85rem; color: var(--ink-soft); margin-top: 1rem; line-height: 1.5; }
+      .about-text p { margin: 0 0 1.2rem; color: var(--ink-soft); font-size: 1.06rem; line-height: 1.7; }
+      .about-text p strong { color: var(--ink); }
+      .about-text p:first-of-type { font-size: 1.18rem; color: var(--ink); }
+      .role-list { list-style: none; margin: 1.4rem 0 0; padding: 0; display: grid; gap: .55rem; }
+      .role-list li {
+        display: flex; gap: .7rem; align-items: baseline;
+        background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: .7rem 1rem;
+        font-size: .98rem;
+      }
+      .role-list li::before { content: "✦"; color: var(--gold); flex: none; }
+      .role-list b { font-weight: 800; }
+      .role-list a { font-weight: 700; color: var(--pink-deep); text-underline-offset: 3px; }
+
+      /* trajetória */
+      .journey { background: var(--bg-deep); color: var(--on-deep); }
+      .journey .sec-kicker { color: var(--pink-soft); }
+      .journey h2.sec-title em { color: var(--gold-bright); }
+      .journey .sec-lede { color: var(--on-deep-soft); }
+      .feat-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; margin-bottom: 2.6rem; }
+      .feat {
+        background: var(--bg-deep-2); border: 1px solid var(--line-deep); border-radius: 20px; overflow: hidden;
+        display: flex; flex-direction: column;
+      }
+      .feat img { width: 100%; aspect-ratio: 16/10.5; object-fit: cover; display: block; }
+      .feat .body { padding: 1.6rem 1.7rem 1.8rem; display: flex; flex-direction: column; flex: 1; }
+      .feat .when { font-size: .8rem; font-weight: 800; letter-spacing: .18em; text-transform: uppercase; color: var(--gold-bright); margin: 0 0 .45rem; }
+      .feat h3 { font-family: "DM Serif Display", Georgia, serif; font-weight: 400; font-size: 1.5rem; line-height: 1.22; margin: 0 0 .6rem; }
+      .feat p { margin: 0 0 .85rem; color: var(--on-deep-soft); font-size: .99rem; line-height: 1.68; }
+      .feat p strong { color: var(--on-deep); }
+      .feat .formal {
+        border-top: 1px dashed var(--line-deep); padding-top: .85rem; margin-top: .2rem;
+        font-size: .93rem;
+      }
+      .feat .formal .tag {
+        display: inline-block; font-size: .72rem; font-weight: 800; letter-spacing: .18em; text-transform: uppercase;
+        color: var(--gold-bright); border: 1px solid var(--line-deep); border-radius: 999px;
+        padding: .3rem .7rem; margin-bottom: .55rem;
+      }
+      .feat .formal p { margin: 0 0 .5rem; }
+      .feat .formal ul { margin: 0; padding-left: 1.15rem; color: var(--on-deep-soft); }
+      .feat .formal li { margin-bottom: .3rem; }
+      .feat .links { margin-top: auto; padding-top: 1rem; display: flex; flex-wrap: wrap; gap: .6rem; }
+      .chip-link {
+        display: inline-flex; align-items: center; gap: .45rem; min-height: 44px;
+        padding: .55rem 1.05rem; border-radius: 999px; font-weight: 700; font-size: .92rem; text-decoration: none;
+        border: 1.5px solid var(--on-deep-soft); color: var(--on-deep);
+      }
+      .chip-link:hover { border-color: var(--gold-bright); color: var(--gold-bright); }
+      .chip-link.solid { background: var(--gold-bright); border-color: var(--gold-bright); color: #221305; }
+      .chip-link.solid:hover { background: #f5c04a; color: #221305; }
+
+      /* endereço escrito ao lado de cada link — legível na página impressa, em PDF ou copiada */
+      .url-note {
+        font-size: .76em; font-weight: 400; opacity: .62;
+        word-break: break-all; overflow-wrap: anywhere;
+      }
+
+      .timeline { list-style: none; margin: 0; padding: 0; position: relative; }
+      /* trilho vertical que desce por toda a linha do tempo */
+      .timeline::before {
+        content: ""; position: absolute; top: .5rem; bottom: .6rem;
+        left: calc(168px + 1.3rem); width: 3px; border-radius: 3px;
+        background: linear-gradient(180deg, var(--gold-bright), var(--gold) 50%, var(--gold-bright));
+        box-shadow: 0 0 12px rgba(232, 169, 28, .35);
+      }
+      /* losango que fecha a linha, no fim da trajetória */
+      .timeline::after {
+        content: ""; position: absolute; bottom: -.35rem;
+        left: calc(168px + 1.3rem); width: 11px; height: 11px;
+        transform: translateX(-50%) rotate(45deg);
+        background: var(--gold-bright);
+      }
+      .timeline li {
+        display: grid; grid-template-columns: 168px 1fr; gap: 2.6rem;
+        padding: 1.55rem 0; align-items: baseline; position: relative;
+      }
+      /* ponto de cada data, cravado sobre o trilho */
+      .timeline li::before {
+        content: ""; position: absolute; z-index: 1;
+        left: calc(168px + 1.3rem); top: 1.72rem;
+        width: 15px; height: 15px; border-radius: 50%;
+        transform: translateX(-50%);
+        background: var(--bg-deep);
+        border: 3.5px solid var(--gold-bright);
+        box-shadow: 0 0 0 5px var(--bg-deep);
+      }
+      /* tracinho dourado que liga o ponto ao texto do item */
+      .timeline li::after {
+        content: ""; position: absolute;
+        left: calc(168px + 1.3rem + 10px); top: calc(1.72rem + 6.5px);
+        width: calc(1.3rem - 10px); height: 2px;
+        background: linear-gradient(90deg, var(--gold), transparent);
+      }
+      .timeline .date { font-family: "DM Serif Display", Georgia, serif; font-size: 1.15rem; color: var(--gold-bright); white-space: nowrap; text-align: right; }
+
+      /* divisor ornamental que abre a linha do tempo */
+      .tl-head { display: flex; align-items: center; gap: 1.1rem; margin: 0 0 1.4rem; }
+      .tl-head h3 {
+        font-family: "DM Serif Display", Georgia, serif; font-weight: 400;
+        font-size: clamp(1.5rem, 3.4vw, 1.85rem); margin: 0; color: var(--on-deep); white-space: nowrap;
+      }
+      .tl-head h3 em { font-style: italic; color: var(--gold-bright); }
+      .tl-head .tl-rule { flex: 1; height: 1px; background: linear-gradient(90deg, transparent, var(--gold)); }
+      .tl-head .tl-rule:last-child { background: linear-gradient(90deg, var(--gold), transparent); }
+      .timeline h4 { margin: 0 0 .35rem; font-size: 1.12rem; font-weight: 800; line-height: 1.35; }
+      .timeline p { margin: 0; color: var(--on-deep-soft); font-size: .97rem; line-height: 1.68; }
+      .timeline p + p { margin-top: .85rem; }
+      .timeline p.note { font-size: .9rem; border-top: 1px dashed var(--line-deep); padding-top: .6rem; }
+      .timeline a { color: var(--blue-soft); font-weight: 700; text-underline-offset: 3px; display: inline-block; padding: .2rem 0; }
+      .timeline a:hover { color: var(--pink-soft); }
+
+      .timeline .quote {
+        margin-top: .7rem; padding: .9rem 1.05rem;
+        background: rgba(232,169,28,.08); border: 1px solid var(--line-deep); border-radius: 12px;
+        font-size: .95rem; color: var(--on-deep-soft);
+      }
+      .timeline .quote p { margin: 0 0 .5rem; font-style: italic; }
+      .timeline .quote p:last-child { margin-bottom: 0; }
+      .timeline .quote .credit { font-style: normal; font-size: .86rem; color: var(--gold-bright); font-weight: 700; }
+
+      /* acervo de provas em imagem */
+      .proofs-head { margin-top: 2.8rem; }
+      .proofs-head h3 { font-family: "DM Serif Display", Georgia, serif; font-weight: 400; font-size: 1.7rem; margin: 0 0 .4rem; }
+      .proofs-head p { color: var(--on-deep-soft); margin: 0 0 1.4rem; max-width: 42rem; font-size: .99rem; }
+      .proof-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+      .proof { margin: 0; background: var(--bg-deep-2); border: 1px solid var(--line-deep); border-radius: 16px; overflow: hidden; }
+      .proof img { width: 100%; aspect-ratio: 3 / 3.3; object-fit: cover; display: block; }
+      .proof figcaption { padding: .85rem 1rem 1rem; font-size: .88rem; color: var(--on-deep-soft); line-height: 1.5; }
+      .proof figcaption b { color: var(--on-deep); display: block; font-size: .95rem; margin-bottom: .15rem; }
+
+      /* contato */
+      .contact {
+        background: var(--bg-deep); color: var(--on-deep); text-align: center; position: relative; overflow: hidden;
+      }
+      .contact .weave-layer { position: absolute; inset: 0; pointer-events: none; }
+      .contact-inner { position: relative; max-width: 44rem; margin: 0 auto; }
+      .contact h2 {
+        font-family: "DM Serif Display", Georgia, serif; font-weight: 400;
+        font-size: clamp(2.2rem, 6vw, 3.6rem); line-height: 1.1; margin: 0 0 1rem;
+      }
+      .contact h2 em { font-style: italic; color: var(--gold-bright); }
+      .contact p { color: var(--on-deep-soft); margin: 0 auto 1.8rem; max-width: 34rem; }
+      .contact .handle {
+        font-family: "DM Serif Display", Georgia, serif; font-size: clamp(1.3rem, 3.4vw, 1.8rem);
+        color: var(--pink-soft); display: inline-block; margin-top: 1.2rem; text-underline-offset: 5px;
+        padding: .4rem 0;
+      }
+      footer {
+        background: var(--bg-deep); color: var(--on-deep-soft);
+        border-top: 1px solid var(--line-deep); padding: 1.6rem 0 2.2rem; font-size: .9rem;
+      }
+      footer .wrap { display: flex; flex-wrap: wrap; gap: .6rem 2rem; justify-content: space-between; }
+      footer a { color: var(--on-deep); font-weight: 600; text-underline-offset: 3px; display: inline-block; padding: .3rem 0; }
+
+      /* reveal */
+      .rv { opacity: 0; transform: translateY(18px); transition: opacity .6s ease, transform .6s ease; }
+      .rv.in { opacity: 1; transform: none; }
+      @media (prefers-reduced-motion: reduce) { .rv { opacity: 1; transform: none; transition: none; } }
+
+      /* ---------- faixa de números ---------- */
+      .stats-band { background: var(--panel); border-bottom: 1px solid var(--line); }
+      .stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; }
+      .stat { padding: 1.6rem 1.2rem 1.5rem; text-align: center; border-left: 1px solid var(--line); }
+      .stat:first-child { border-left: none; }
+      .stat .n { font-family: "DM Serif Display", Georgia, serif; font-size: clamp(2rem, 4.5vw, 2.9rem); line-height: 1; display: block; color: var(--ink); }
+      .stat:nth-child(1) .n { color: var(--pink-deep); }
+      .stat:nth-child(2) .n { color: var(--gold); }
+      .stat:nth-child(3) .n { color: var(--blue); }
+      .stat:nth-child(4) .n { color: var(--pink-deep); }
+      .stat .l { display: block; margin-top: .5rem; font-size: .88rem; color: var(--ink-soft); line-height: 1.45; }
+      .feat .voices { margin: .2rem 0 .4rem; padding: .85rem 1rem; background: rgba(232,169,28,.08); border: 1px solid var(--line-deep); border-radius: 12px; font-size: .93rem; color: var(--on-deep-soft); }
+      .feat .voices b { color: var(--on-deep); }
+      .feat .voices span { display: block; margin-bottom: .3rem; }
+      .feat .voices span:last-child { margin-bottom: 0; }
+      @media (max-width: 900px) {
+        .stats-grid { grid-template-columns: 1fr 1fr; }
+        .stat { border-left: none; border-top: 1px solid var(--line); padding: 1.3rem .8rem 1.2rem; }
+        .stat:nth-child(-n+2) { border-top: none; }
+        .stat:nth-child(even) { border-left: 1px solid var(--line); }
+      }
+
+      /* ---------- responsivo ---------- */
+      @media (max-width: 900px) {
+        .hero-inner { grid-template-columns: 1fr; padding-top: 2rem; }
+        .hero-photo { order: -1; width: min(78vw, 340px); }
+        .hero-photo .frame { aspect-ratio: 3 / 3.4; }
+        h1.hero-name { font-size: clamp(3.4rem, 17vw, 5rem); }
+        .concept-grid, .feat-grid, .about-grid { grid-template-columns: 1fr; }
+        .about-photo { max-width: 420px; }
+        .timeline::before { left: 9px; }
+        .timeline::after { left: 9px; }
+        .timeline li { grid-template-columns: 1fr; gap: .25rem; padding-left: 2.3rem; }
+        .timeline li::before { left: 9px; top: 1.8rem; }
+        .timeline li::after { display: none; }
+        .timeline .date { text-align: left; }
+        .tl-head { gap: .7rem; }
+        .tl-head h3 { white-space: normal; text-align: center; font-size: 1.4rem; }
+        .proof-grid { grid-template-columns: 1fr 1fr; }
+      }
+    </style>
+  </head>
+  <body>
+
+    <!-- ============ HERO ============ -->
+    <header class="hero">
+      <div class="weave-layer weave"></div>
+      <div class="wrap hero-inner">
+        <div>
+          <span class="hero-eyebrow">Registro de trajetória · Palestrante · Letramento transracial</span>
+          <h1 class="hero-name">Ever<br /><em>Maria</em></h1>
+          <p class="hero-phrase"><span class="w-travesti">Travesti,</span> <span class="w-coord">coordenadora</span> e <span class="w-filosofa">filósofa.</span></p>
+          <p class="hero-lede" style="margin-bottom:.75rem">Esta página é o <strong>registro documentado</strong> de um caminho já percorrido: seminários nacionais do FONATRANS — o Fórum Nacional de Travestis e Transexuais Negras e Negros —, mesas ao lado das maiores referências do pensamento travesti brasileiro, falas públicas em São Paulo, Belo Horizonte e Brasília, participação em comitês e audiências onde se decidem políticas públicas — cada passo com <strong>data, contexto e prova</strong>.</p>
+          <p class="hero-lede">A filosofia que sustenta tudo é a <strong>força da coletividade</strong>: organizar em rede, em coletividades, ninguém sozinha. E o fio que costura o trabalho é o <strong>letramento transracial</strong>: a leitura de raça e identidade de gênero juntas, como elas acontecem na vida real.</p>
+          <div class="hero-ctas">
+            <a class="btn btn-gold" href="#trajetoria">Ver a trajetória registrada</a>
+            <a class="btn btn-ghost" href="#quem-e">Quem é Ever Maria</a>
+          </div>
+          <div class="hero-roles">
+            <span>Coordenadora Estadual do <a href="https://www.instagram.com/fonatrans.sp" target="_blank" rel="noopener">FONATRANS-SP</a> <span class="url-note">(→ https://www.instagram.com/fonatrans.sp)</span></span>
+            <span>Fundadora do <a href="https://www.instagram.com/institutotransverso" target="_blank" rel="noopener">Instituto Transverso</a> <span class="url-note">(→ https://www.instagram.com/institutotransverso)</span></span>
+            <span>Oficineira no SESC Jundiaí — Fim de Semana Geek, 2024</span>
+          </div>
+        </div>
+        <figure class="hero-photo" style="margin:0">
+          <span class="badge-rot">Filósofa · Coordenadora estadual</span>
+          <div class="frame">
+            <img src="assets/ever-bandeira.jpg" alt="Ever Maria segurando a bandeira do FONATRANS Brasil, com as cores da bandeira trans e o lema “Pelo fim do transracismo”, durante o seminário do FONATRANS em Cachoeiro de Itapemirim (ES)" />
+          </div>
+          <figcaption>Ever com a bandeira do FONATRANS — “Pelo fim do transracismo” — no seminário de Cachoeiro de Itapemirim (ES), nov/2026.</figcaption>
+        </figure>
+      </div>
+      <div class="flagstripe" aria-hidden="true"><span class="b"></span><span class="p"></span><span class="w"></span><span class="p"></span><span class="b"></span><span class="k"></span><span class="r"></span><span class="y"></span><span class="g"></span></div>
+    </header>
+
+    <!-- ============ LETREIRO ============ -->
+    <div class="marquee-band" aria-hidden="true">
+      <div class="marquee">
+        <p><span>Força da coletividade</span><i>✦</i><span>Organizar em rede</span><i>✦</i><span>Letramento transracial</span><i>✦</i><span>Filosofia</span><i>✦</i><span>Ancestralidade</span><i>✦</i><span>Cidadania trans</span><i>✦</i><span>Antirracismo na prática</span><i>✦</i></p>
+        <p><span>Força da coletividade</span><i>✦</i><span>Organizar em rede</span><i>✦</i><span>Letramento transracial</span><i>✦</i><span>Filosofia</span><i>✦</i><span>Ancestralidade</span><i>✦</i><span>Cidadania trans</span><i>✦</i><span>Antirracismo na prática</span><i>✦</i></p>
+      </div>
+    </div>
+
+    <!-- ============ NÚMEROS DA TRAJETÓRIA ============ -->
+    <div class="stats-band" aria-label="Números verificados da trajetória">
+      <div class="wrap stats-grid">
+        <div class="stat rv"><span class="n">3</span><span class="l">capitais com falas públicas registradas — São Paulo, Belo Horizonte e Brasília</span></div>
+        <div class="stat rv"><span class="n">2</span><span class="l">seminários nacionais do projeto Transicionando Oportunidades — São Paulo e Espírito Santo</span></div>
+        <div class="stat rv"><span class="n">15.249</span><span class="l">votos de Erika Hilton em Jundiaí, cidade que Ever coordenou na campanha de 2026</span></div>
+        <div class="stat rv"><span class="n">16.333</span><span class="l">visualizações do vídeo mais visto de Ever — ensinando na Ctrl+Play</span></div>
+      </div>
+    </div>
+
+    <!-- ============ CONCEITO ============ -->
+    <section id="conceito">
+      <div class="wrap">
+        <div class="sec-head rv">
+          <p class="sec-kicker">O conceito</p>
+          <h2 class="sec-title">Raça e gênero caminham juntas. <em>E o letramento de Ever celebra as duas.</em></h2>
+          <p class="sec-lede">Letramento transracial é aprender a ler o Brasil como ele é: um país onde o corpo trans e o corpo negro atravessam as mesmas instituições — escola, hospital, empresa, repartição. É o conceito que Ever estuda, ensina e carrega para cada mesa, seminário e fala pública registrada nesta página.</p>
+        </div>
+        <figure class="philosophy-quote rv" style="margin-top:0">
+          <span class="qmark" aria-hidden="true">“</span>
+          <blockquote cite="https://www.instagram.com/p/DgLIAJykeaF/">
+            <p>“Sua caminhada reúne <em>reflexão, articulação política e iniciativa coletiva</em>, contribuindo para ampliar espaços de participação e fortalecer a organização da população trans.”</p>
+            <p>“Reconhecer sua trajetória é valorizar o protagonismo de travestis negras na construção de iniciativas que ultrapassam a representatividade e se materializam em <em>organização, participação e transformação social</em> — e reafirmar que <em>nossos corpos também produzem pensamento, conhecimento e caminhos para o futuro</em>.”</p>
+          </blockquote>
+          <figcaption>
+            <span><span class="src">FONATRANS</span> — legenda do reconhecimento a Ever Maria, 25 de novembro de 2026. É assim que o fórum nacional descreve a caminhada de Ever — e é essa a filosofia que ela assume como sua: a força da coletividade, o organizar em rede, em coletividades.</span>
+            <a class="chip-link" href="https://www.instagram.com/p/DgLIAJykeaF/" target="_blank" rel="noopener">Ver o reconhecimento ↗</a> <span class="url-note">(→ https://www.instagram.com/p/DgLIAJykeaF/)</span>
+          </figcaption>
+        </figure>
+        <div class="concept-grid">
+          <article class="concept-card rv">
+            <span class="num">01</span>
+            <h3>Juntas, num só olhar</h3>
+            <p>Raça e identidade de gênero lidas ao mesmo tempo, num só gesto de leitura — é assim que a vida real de pessoas trans negras acontece, e é assim que Ever a estuda e a ensina.</p>
+          </article>
+          <article class="concept-card rv">
+            <span class="num">02</span>
+            <h3>Com dados, lei e protocolos</h3>
+            <p>O trabalho de Ever se apoia em dados públicos, nas leis em vigor e nas regras que as instituições têm o dever de cumprir — sempre com fonte e fundamento.</p>
+          </article>
+          <article class="concept-card rv">
+            <span class="num">03</span>
+            <h3>Da filosofia à prática</h3>
+            <p>Formação filosófica e vivência de movimento social convertidas em presença concreta, sempre em rede: coordenar um seminário nacional, falar numa audiência pública, sentar à mesa de um comitê federal.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ QUEM É ============ -->
+    <section class="about" id="quem-e">
+      <div class="wrap">
+        <div class="sec-head rv">
+          <p class="sec-kicker">Quem é Ever Maria</p>
+          <h2 class="sec-title">Uma travesti que <em>estuda, coordena e ensina</em></h2>
+          <p class="sec-lede">O conceito tem nome, rosto e território: é a prática de uma mulher que construiu autoridade no movimento social, na sala de aula e no estudo — e é essa trajetória que os registros a seguir documentam, um a um.</p>
+        </div>
+        <div class="about-grid">
+          <figure class="about-photo rv" style="margin:0">
+            <div class="frame">
+              <img src="assets/seminario-sp-mesa.jpg" alt="Ever Maria falando ao microfone na mesa de abertura do Seminário Transicionando Oportunidades, em São Paulo, com a faixa do FONATRANS sobre a mesa" />
+            </div>
+            <figcaption>Ever falando ao microfone na mesa de abertura do Seminário Transicionando Oportunidades, em São Paulo (out/2026) — o encontro paulista do projeto nacional do FONATRANS, que ela coordenou no estado, com a faixa do fórum sobre a mesa.</figcaption>
+          </figure>
+          <div class="about-text rv">
+            <p>Ever Maria é <strong>travesti negra e filósofa</strong> — Licenciatura em Filosofia (UNINTER) — e construiu sua autoridade onde ela costuma nascer: no movimento social, na sala de aula e no estudo sistemático.</p>
+            <p>Em janeiro de 2026 entrou para o <strong>FONATRANS</strong> (Fórum Nacional de Travestis e Transexuais Negras e Negros) e assumiu a <strong>coordenação estadual em São Paulo</strong>. Na virada para 2026, fundou também o <strong>Instituto Transverso</strong>, em Jundiaí, sua base local de organização e atuação na cidade.</p>
+            <p>Desde 2021 é professora de tecnologia na Ctrl+Play, em Jundiaí — o vídeo mais visto do seu perfil é ela ensinando: <strong>16.333 visualizações, 2.554 curtidas e 317 comentários</strong> no reel “Vivências na Ctrl+Play” (abr/2026).</p>
+            <p>É dessa sala de aula, somada ao movimento social e a anos de estudo, que nasce a autoridade que os registros abaixo documentam.</p>
+            <ul class="role-list">
+              <li><span><b>Coordenadora Estadual</b> do FONATRANS em São Paulo — <a href="https://www.instagram.com/fonatrans.sp" target="_blank" rel="noopener">@fonatrans.sp</a> <span class="url-note">(→ https://www.instagram.com/fonatrans.sp)</span></span></li>
+              <li><span><b>Fundadora</b> do Instituto Transverso — <a href="https://www.instagram.com/institutotransverso" target="_blank" rel="noopener">@institutotransverso</a> <span class="url-note">(→ https://www.instagram.com/institutotransverso)</span></span></li>
+              <li><span><b>Filósofa</b> — Licenciatura em Filosofia (UNINTER)</span></li>
+              <li><span><b>Professora de tecnologia</b> desde 2021 (Ctrl+Play, Jundiaí)</span></li>
+              <li><span><b>Filiada ao PT desde 2023</b> — Partido dos Trabalhadores (Partido das Trabalhadoras e dos Trabalhadores) e <b>membro do diretório municipal</b> do partido em Jundiaí</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TRAJETÓRIA ============ -->
+    <section class="journey" id="trajetoria">
+      <div class="wrap">
+        <div class="sec-head rv">
+          <p class="sec-kicker">Trajetória com provas</p>
+          <h2 class="sec-title">Uma trajetória <em>vivida e registrada.</em></h2>
+          <p class="sec-lede">Cada item abaixo vem com a sua fonte — vídeo, registro oficial ou publicação de outras instituições: a trajetória de Ever foi construída passo a passo, com prova de cada passo, e merece ser contada inteira.</p>
+        </div>
+
+        <div class="feat-grid">
+          <article class="feat rv">
+            <img src="assets/seminario-sp-grupo.jpg" alt="Foto de grupo das participantes do Seminário Transicionando Oportunidades segurando a bandeira trans, no Hotel São Rafael, em São Paulo" />
+            <div class="body">
+              <p class="when">São Paulo · 8–11 out 2026 · Hotel São Rafael</p>
+              <h3>Seminário Transicionando Oportunidades — Vida Sustentável aos Corpos Trans Negros</h3>
+              <p>Em outubro de 2026, Ever foi a <strong>coordenadora principal, no estado de São Paulo</strong>, do seminário paulista do projeto nacional Transicionando Oportunidades, do FONATRANS — contratada formalmente como <strong>Assistente de Mobilização Local</strong>, ela esteve à frente da organização do encontro no estado. O projeto é executado sob o <strong>Termo de Fomento nº 987853/2025</strong>, de emenda da deputada federal Erika Hilton. Durante quatro dias, no Hotel São Rafael, na República, o seminário reuniu <strong>35 pessoas na lista oficial</strong> — pessoas trans negras em formação, escuta e organização coletiva.</p>
+              <p>A mesa de abertura mostra o tamanho do encontro: ao lado de Ever estavam <strong>Amanda Paschoal</strong>, vereadora de São Paulo, e <strong>Sofia Favero</strong>, deputada estadual — as duas representando o mandato da deputada federal Erika Hilton, a House of Hilton, que financiou o projeto. Foi a coordenadora estadual do FONATRANS dividindo a mesa com o mandato que tornou o seminário possível.</p>
+              <p>Na programação, dois nomes de referência nacional: <strong>Maite Schneider</strong>, fundadora da Transempregos — a plataforma que aproxima pessoas trans do emprego formal —, falou de trabalho com carteira assinada, entrevistas e profissionalização; e <strong>Beatriz Condini</strong>, responsável pelos projetos e pela captação de recursos do FONATRANS, ensinou o caminho prático de escrever projetos, disputar editais e captar recursos.</p>
+              <p>Como encaminhamento, o encontro deixou plantada a proposta de criar um grupo de trabalho de tecnologia no âmbito do FONATRANS — uma semente para os próximos passos do projeto.</p>
+              <div class="formal">
+                <span class="tag">Vínculo formal registrado</span>
+                <p>Ever Maria atuou como <strong>Assistente de Mobilização Local</strong>, contratada via MEI pelo <strong>FONATRANS</strong>, no projeto <strong>“Transicionando Oportunidades — Vida Sustentável aos Corpos Trans Negros — São Paulo Capital”</strong>, executado sob o <strong>Termo de Fomento nº 987853/2025</strong>, conveniado com a Secretaria Nacional de Políticas LGBTQI+ do Ministério dos Direitos Humanos e Cidadania. O vínculo vigorou de <strong>30/05/2026 a 30/09/2026</strong> — quatro meses de trabalho formal no projeto que culminou no seminário que ela coordenou em São Paulo.</p>
+                <p>Funções exercidas no período:</p>
+                <ul>
+                  <li>Acolhimento e acompanhamento dos atendimentos do projeto</li>
+                  <li>Apoio à coordenação e à organização local do evento</li>
+                  <li>Mobilização social e divulgação do seminário</li>
+                  <li>Inscrições e suporte à organização no território</li>
+                  <li>Relatórios mensais de atividades</li>
+                </ul>
+              </div>
+              <div class="links">
+                <a class="chip-link solid" href="https://www.instagram.com/p/DeRoE9OoJuu/" target="_blank" rel="noopener">Registro no Instagram ↗</a> <span class="url-note">(→ https://www.instagram.com/p/DeRoE9OoJuu/)</span>
+              </div>
+            </div>
+          </article>
+          <article class="feat rv">
+            <img src="assets/ever-leque.jpg" alt="Ever Maria segurando um leque com o retrato de Jovanna Baby, matriarca do FONATRANS, ao lado do banner do seminário em Cachoeiro de Itapemirim (ES)" />
+            <div class="body">
+              <p class="when">Cachoeiro de Itapemirim (ES) · 15–18 nov 2026</p>
+              <h3>Seminário Transicionando e Enegrecendo as Oportunidades para Pessoas Trans Negras no Sul do ES</h3>
+              <p>Ever viajou ao Espírito Santo para <strong>representar Jovanna Baby — fundadora e matriarca do FONATRANS — e o fórum nacional</strong> no seminário executado sob o <strong>Termo de Fomento nº 997171/2026</strong>, com coordenação local de <strong>Ágatha Benks</strong>, a coordenadora do projeto no estado. Realizado em Cachoeiro de Itapemirim, o encontro reuniu <strong>30 inscritos</strong>.</p>
+              <p>Ever integrou a mesa de abertura, concedeu a entrevista publicada sobre o evento e ficou responsável pelo envio da lista de presença ao FONATRANS nacional.</p>
+              <p>Na programação, <strong>Beatriz Condini</strong> — a responsável pelos projetos e pela captação de recursos do FONATRANS — conduziu a formação sobre editais e formalização como MEI, e a escritora <strong>Luciene Carla Corrêa Francelino</strong> apresentou o seu livro “Corpos Dissidentes”, com a fala “Para além da prostituição”.</p>
+              <p>É a confiança do FONATRANS nacional no trabalho de Ever em cena: representar o fórum fora do seu estado, sentar à mesa de abertura e sustentar, com presença e organização, um seminário inteiro — do acolhimento das participantes ao registro que voltou para o fórum nacional.</p>
+              <p>Durante o próprio seminário, no segundo dia (<strong>16/11/2026</strong>), o encontro foi registrado pela imprensa local: a <strong>TV Gazeta</strong>, afiliada da Globo no Espírito Santo, exibiu no jornal <strong>Gazeta Meio Dia</strong> a reportagem “Seminário discute inclusão de pessoas trans”, com imagens do evento em Cachoeiro de Itapemirim.</p>
+              <p>Foi um registro do seminário feito pela emissora — a televisão aberta acompanhando, em tempo real, o trabalho que acontecia ali.</p>
+              <div class="links">
+                <a class="chip-link solid" href="https://www.instagram.com/reel/DgAQ_EPpSKU/" target="_blank" rel="noopener">Entrevista de Ever ↗</a> <span class="url-note">(→ https://www.instagram.com/reel/DgAQ_EPpSKU/)</span>
+                <a class="chip-link" href="https://www.instagram.com/reel/Df0c50RpdHr/" target="_blank" rel="noopener">Registro da TV Gazeta ↗</a> <span class="url-note">(→ https://www.instagram.com/reel/Df0c50RpdHr/)</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="tl-head rv">
+          <span class="tl-rule" aria-hidden="true"></span>
+          <h3>Linha do tempo · <em>2021–2026</em></h3>
+          <span class="tl-rule" aria-hidden="true"></span>
+        </div>
+
+        <ul class="timeline">
+          <li class="rv">
+            <span class="date">jul · 2021</span>
+            <div>
+              <h4>Começa a dar aulas na Ctrl+Play, em Jundiaí</h4>
+              <p>Em julho de 2021, Ever começa a dar aulas como <strong>instrutora de programação e tecnologia</strong> na Ctrl+Play, em Jundiaí — trabalho que exerceu por cerca de cinco anos, ensinando crianças e adolescentes, inclusive <strong>crianças pré-alfabetizadas e em alfabetização</strong>.</p>
+              <p>É dessa sala de aula que nasce boa parte da sua prática de ensinar — <strong>com resultados</strong>, como mostra o vídeo que ela publicou do aluno de Ever: o reel “Vivências na Ctrl+Play” (abr/2026), o mais visto do perfil, com <strong>16.333 visualizações</strong>. <a href="https://www.instagram.com/reel/DXAIkvnCWy9/" target="_blank" rel="noopener">Assistir ao registro ↗</a> <span class="url-note">(→ https://www.instagram.com/reel/DXAIkvnCWy9/)</span></p>
+            </div>
+          </li>
+          <li class="rv">
+            <span class="date">15–17 nov · 2024</span>
+            <div>
+              <h4>Oficineira no SESC Jundiaí — Fim de Semana Geek</h4>
+              <p>Conduziu a oficina <strong>“Criando Games”</strong> na programação oficial do Fim de Semana Geek do SESC Jundiaí, anunciada pelo perfil oficial da instituição — o registro formal mais antigo da atuação de Ever como oficineira. <a href="https://www.instagram.com/p/DB3rDR_MTmK/" target="_blank" rel="noopener">Post oficial do @sescjundiai ↗</a> <span class="url-note">(→ https://www.instagram.com/p/DB3rDR_MTmK/)</span></p>
+              <p>Foram três dias de criação: no primeiro, um <strong>labirinto inspirado em Pac-Man</strong>; no segundo, um <strong>jogo de plataforma inspirado em Mario</strong>; e no terceiro, por ser o período do <strong>Dia da Consciência Negra</strong>, o tema foi a <strong>mitologia africana</strong> — com os elementos da natureza e o Sankofa guiando os jogos criados pelas crianças.</p>
+              <p>A oficina <strong>lotou</strong>: a placa na porta terminou o fim de semana com o aviso “VAGAS ESGOTADAS”, e há vídeo de Ever apresentando a atividade para as crianças.</p>
+            </div>
+          </li>
+          <li class="rv">
+            <span class="date">set · 2025</span>
+            <div>
+              <h4>Integra o Diretório Municipal do PT em Jundiaí</h4>
+              <p><strong>Filiada ao PT desde 2023</strong>, Ever faz parte do <strong>diretório municipal do Partido dos Trabalhadores (PT) em Jundiaí</strong>: ela fez parte da nova direção que tomou posse em setembro de 2025 e segue como membro do diretório — ou seja, ajuda a decidir os rumos do partido na cidade, como registra a publicação da posse. <a href="https://www.instagram.com/p/DOnwF6JDUAm/" target="_blank" rel="noopener">Registro da posse ↗</a> <span class="url-note">(→ https://www.instagram.com/p/DOnwF6JDUAm/)</span></p>
+            </div>
+          </li>
+          <li class="rv">
+            <span class="date">dez · 2025</span>
+            <div>
+              <h4>Nascimento do Instituto Transverso</h4>
+              <p>Carta aberta de fundação do instituto que ela criou em Jundiaí, sua base local de organização, formação e atuação pública na cidade. <a href="https://www.instagram.com/p/DSxwQ8CAZAP/" target="_blank" rel="noopener">Ler a carta ↗</a> <span class="url-note">(→ https://www.instagram.com/p/DSxwQ8CAZAP/)</span></p>
+            </div>
+          </li>
+          <li class="rv">
+            <span class="date">29 jan · 2026</span>
+            <div>
+              <h4>III Marcha Trans Nacional — Brasília</h4>
+              <p>O ano de 2026 começou para Ever em Brasília, no <strong>Dia Nacional da Visibilidade Trans</strong> (29 de janeiro), na <strong>III Marcha Trans Nacional</strong> — a marcha que reúne o movimento trans de todo o país na capital federal.</p>
+              <p>Ever esteve presente participando e representando, levando a voz de São Paulo e do FONATRANS ao palco nacional onde o ano político do movimento se abre: Brasília como cenário, e ela no meio da marcha, em registro feito por Matheus Durante (<a href="https://www.instagram.com/durantepoeta" target="_blank" rel="noopener">@durantepoeta</a> <span class="url-note">(→ https://www.instagram.com/durantepoeta)</span>) e nas publicações do dia. <a href="https://www.instagram.com/p/DUF5ODUETD-/" target="_blank" rel="noopener">Registro da marcha ↗</a> <span class="url-note">(→ https://www.instagram.com/p/DUF5ODUETD-/)</span> · <a href="https://www.instagram.com/p/DUGAVS0FXsh/" target="_blank" rel="noopener">Mais registros ↗</a> <span class="url-note">(→ https://www.instagram.com/p/DUGAVS0FXsh/)</span></p>
+            </div>
+          </li>
+          <li class="rv">
+            <span class="date">31 jan · 2026</span>
+            <div>
+              <h4>4ª Marcha Trans de Jundiaí</h4>
+              <p>Dois dias depois, a marcha era em casa: a <strong>4ª Marcha Trans de Jundiaí</strong>, em 31 de janeiro de 2026, tomou as ruas da cidade onde Ever constrói sua base — marcha e organização local, registradas pelo <strong>Instituto Transverso</strong>, o instituto que ela fundou. É a liderança de Ever na própria cidade, ano após ano: a rua como lugar de fala pública, com o nome de Ever à frente do registro e da mobilização. <a href="https://www.instagram.com/p/DUN3CxuDmYb/" target="_blank" rel="noopener">Registro da marcha ↗</a> <span class="url-note">(→ https://www.instagram.com/p/DUN3CxuDmYb/)</span> · <a href="https://www.instagram.com/reel/DUI9qgiDfdU/" target="_blank" rel="noopener">Vídeo da marcha ↗</a> <span class="url-note">(→ https://www.instagram.com/reel/DUI9qgiDfdU/)</span></p>
+            </div>
+          </li>
+          <li class="rv">
+            <span class="date">17 mai · 2026</span>
+            <div>
+              <h4>Sistema de Inteligência Territorial do PT Jundiaí — apresentação pública</h4>
+              <p>Apresentou a plataforma que ela mesma desenvolveu — com código, mapa da cidade e identificação de filiados — juntando o que aprendeu em anos de sala de aula de tecnologia com o trabalho de organizar o partido em Jundiaí. <a href="https://www.instagram.com/p/DYcn6G-laUb/" target="_blank" rel="noopener">Registro da apresentação ↗</a> <span class="url-note">(→ https://www.instagram.com/p/DYcn6G-laUb/)</span></p>
+            </div>
+          </li>
+          <li class="rv">
+            <span class="date">20–23 mai · 2026</span>
+            <div>
+              <h4>11º Encontro Nacional do FONATRANS — Belo Horizonte</h4>
+              <p>Fala como coordenadora estadual de São Paulo no maior encontro nacional do fórum, registrada em vídeo: Ever fala sozinha ao microfone, na abertura com as bandeiras do FONATRANS, levando a voz de São Paulo ao palco nacional do movimento. <a href="https://www.instagram.com/reel/DY9w6jHs74j/" target="_blank" rel="noopener">Assistir à fala ↗</a> <span class="url-note">(→ https://www.instagram.com/reel/DY9w6jHs74j/)</span></p>
+            </div>
+          </li>
+          <li class="rv">
+            <span class="date">4–10 jun · 2026</span>
+            <div>
+              <h4>Oficina Nacional de Letramento Transracial do FONATRANS — São Paulo</h4>
+              <p>Mesa “Diálogos TRANSversais” (5 jun, 9h) ao lado de <strong>Jovanna Baby</strong> — fundadora e matriarca do FONATRANS —, da escritora <strong>Amara Moira</strong>, de <strong>Natasha Wonderfull</strong> e de <strong>Andressa Sheron</strong>: o nome de Ever no mesmo cartaz que as maiores referências do pensamento travesti brasileiro.</p>
+              <p>A semana ganhou registro em matéria publicada pela CAMTRA, que apresentou Ever como “filósofa, professora e integrante da Fonatrans-SP”. Dois registros guardam a participação de Ever: a foto da abertura, em que aparece ao lado de Jovanna Baby diante do banner da oficina — a coordenadora estadual ao lado da fundadora do fórum —, e o vídeo do encerramento, em que ela fala ao microfone para o plenário, fechando a semana de formação. <a href="https://camtra.org.br/index.php/2026/06/05/um-dia-de-escuta-memoria-e-fortalecimento-coletivo/" target="_blank" rel="noopener">CAMTRA ↗</a> <span class="url-note">(→ https://camtra.org.br/index.php/2026/06/05/um-dia-de-escuta-memoria-e-fortalecimento-coletivo/)</span> · <a href="https://www.instagram.com/p/DZNA0gaEQa7/" target="_blank" rel="noopener">Programação ↗</a> <span class="url-note">(→ https://www.instagram.com/p/DZNA0gaEQa7/)</span> · <a href="https://www.instagram.com/p/DZXTZIflUg9/" target="_blank" rel="noopener">Registro do 2º dia ↗</a> <span class="url-note">(→ https://www.instagram.com/p/DZXTZIflUg9/)</span></p>
+            </div>
+          </li>
+          <li class="rv">
+            <span class="date">7 jun · 2026</span>
+            <div>
+              <h4>30ª Parada do Orgulho LGBTQIAPN+ de São Paulo</h4>
+              <p>Presença no <strong>trio trans</strong> da maior parada do país, sob a faixa “VISIBILIDADE TRANS” — o <strong>Trio 12</strong>, um dos trios temáticos apresentados pela organização da 30ª Parada.</p>
+              <p>O registro da presença de Ever está na <strong>publicação de Ever mesma</strong>: o carrossel “Registros da 30ª Parada do Orgulho LGBTQIAPN+ de São Paulo”, publicado por ela em <strong>10 de junho de 2026</strong>, com localização marcada na <strong>Av. Paulista</strong> — ela nas fotos, no trio, sob a faixa, na maior parada do país. <a href="https://www.instagram.com/p/DZZ617cFcNG/" target="_blank" rel="noopener">Publicação de Ever da Parada ↗</a> <span class="url-note">(→ https://www.instagram.com/p/DZZ617cFcNG/)</span></p>
+              <p>Como referências do evento, ficam também o post oficial da organização apresentando os trios da 30ª Parada e o vídeo do Metrópoles mostrando o trio trans na avenida: <a href="https://www.instagram.com/p/DZDpDSUFO9J/" target="_blank" rel="noopener">Post oficial da Parada SP ↗</a> <span class="url-note">(→ https://www.instagram.com/p/DZDpDSUFO9J/)</span> · <a href="https://www.tiktok.com/@metropolesoficial/video/7648827521588399378" target="_blank" rel="noopener">Vídeo do Metrópoles sobre o trio ↗</a> <span class="url-note">(→ https://www.tiktok.com/@metropolesoficial/video/7648827521588399378)</span></p>
+            </div>
+          </li>
+          <li class="rv">
+            <span class="date">25–26 jun · 2026</span>
+            <div>
+              <h4>Audiência pública na Câmara Municipal de Jundiaí</h4>
+              <p>Fala como fundadora do Instituto Transverso na audiência pública sobre o Estatuto Municipal da População LGBTQIA+ (PL 15.305/2026) — o projeto de lei que reúne direitos dessa população em Jundiaí. A fala foi registrada pela TV Câmara: no vídeo, ela fala da mesa, com a plaquinha “Ever Maria” à frente. <a href="https://www.instagram.com/reel/DaEANgqATXg/" target="_blank" rel="noopener">Vídeo da Câmara ↗</a> <span class="url-note">(→ https://www.instagram.com/reel/DaEANgqATXg/)</span> · <a href="https://www.instagram.com/reel/DaDo406JCF2/" target="_blank" rel="noopener">Fala completa ↗</a> <span class="url-note">(→ https://www.instagram.com/reel/DaDo406JCF2/)</span></p>
+            </div>
+          </li>
+          <li class="rv">
+            <span class="date">29–30 jun · 2026</span>
+            <div>
+              <h4>Comitê Técnico Nacional de Saúde LGBTIA+ — Brasília</h4>
+              <p>Representou o FONATRANS na reunião do comitê, no Ministério da Saúde, em Brasília, levando as propostas do fórum para a política nacional de saúde da população LGBTIA+. <a href="https://www.instagram.com/p/DaOmlJuDQVG/" target="_blank" rel="noopener">Registro ↗</a> <span class="url-note">(→ https://www.instagram.com/p/DaOmlJuDQVG/)</span></p>
+            </div>
+          </li>
+          <li class="rv">
+            <span class="date">jul · 2026</span>
+            <div>
+              <h4>Defesa pública da Parada e Festival da Mulher Negra — Jundiaí</h4>
+              <p>Em julho, quando a Prefeitura tentou barrar a realização da Parada de Jundiaí, a publicação de Ever contra o veto alcançou <strong>1.864 curtidas e 141 comentários</strong>.</p>
+              <p>No mesmo mês, desfilou no <strong>Festival da Mulher Negra Afro-Latina-Caribenha</strong>, no desfile “Fios da Ancestralidade”, no Clube 28 de Setembro — presença cultural negra registrada por fotografia profissional. <a href="https://www.instagram.com/p/Dax6FKNjq-X/" target="_blank" rel="noopener">Publicação contra o veto ↗</a> <span class="url-note">(→ https://www.instagram.com/p/Dax6FKNjq-X/)</span> · <a href="https://www.instagram.com/p/DeIM3-JmZe7/" target="_blank" rel="noopener">Festival ↗</a> <span class="url-note">(→ https://www.instagram.com/p/DeIM3-JmZe7/)</span></p>
+            </div>
+          </li>
+          <li class="rv">
+            <span class="date">27–28 ago · 2026</span>
+            <div>
+              <h4>Seminário Nacional “20 Anos da Lei Maria da Penha” — Brasília</h4>
+              <p>Fala na mesa representando o FONATRANS/SP no seminário “Mulheres Negras Construindo Caminhos para o Enfrentamento às Violências”, promovido pelos Ministérios das Mulheres e da Igualdade Racial. No material oficial do evento, a plaquinha com o nome de Ever: <strong>“Ever Maria Tobias — FONATRANS”</strong>. Integrou a comitiva de dez ativistas do fórum, que levou as pautas do movimento diretamente à ministra das Mulheres, Márcia Lopes. <a href="https://www.instagram.com/p/DclkHPwjh6b/" target="_blank" rel="noopener">Vídeo da fala ↗</a> <span class="url-note">(→ https://www.instagram.com/p/DclkHPwjh6b/)</span></p>
+            </div>
+          </li>
+          <li class="rv">
+            <span class="date">set–out · 2026</span>
+            <div>
+              <h4>Coordenação municipal da campanha de Erika Hilton em Jundiaí</h4>
+              <p>Ever foi a <strong>coordenadora municipal da campanha de Erika Hilton em Jundiaí</strong> nas eleições de 2026, à frente da mobilização de rua na cidade.</p>
+              <p>Em Jundiaí, a campanha somou <strong>15.249 votos</strong> (6,3% dos válidos para deputada federal, 4º lugar na cidade), e Erika Hilton foi reeleita deputada federal com <strong>1.596.472 votos</strong>, a mulher mais votada da história da Câmara. <a href="https://saopaulo.semdono.com.br/erika-hilton-5070/jundiai" target="_blank" rel="noopener">Resultado em Jundiaí ↗</a> <span class="url-note">(→ https://saopaulo.semdono.com.br/erika-hilton-5070/jundiai)</span> · <a href="https://www.votografia.com.br/erikahilton/municipio/jundiai" target="_blank" rel="noopener">Votografia — Jundiaí ↗</a> <span class="url-note">(→ https://www.votografia.com.br/erikahilton/municipio/jundiai)</span></p>
+            </div>
+          </li>
+          <li class="rv">
+            <span class="date">27 set · 2026</span>
+            <div>
+              <h4>21ª Parada do Orgulho LGBTQIAPN+ de Jundiaí — organização e realização</h4>
+              <p><strong>Ever organizou e realizou a 21ª Parada do Orgulho LGBTQIAPN+ de Jundiaí</strong>, em 27 de setembro de 2026, na Av. União dos Ferroviários, com o tema “A RUA NOS FEZ RESISTIR — O CONSELHO FARÁ HISTÓRIA”, em realização do Movimento Aliados (<a href="https://www.instagram.com/aliadosjundiai" target="_blank" rel="noopener">@aliadosjundiai</a> <span class="url-note">(→ https://www.instagram.com/aliadosjundiai)</span>), o coletivo que realiza a parada na cidade. <a href="https://www.instagram.com/p/Ddl_rV_uHBy/" target="_blank" rel="noopener">Flyer oficial ↗</a> <span class="url-note">(→ https://www.instagram.com/p/Ddl_rV_uHBy/)</span> · <a href="https://www.instagram.com/p/DeJ2hLVFZbO/" target="_blank" rel="noopener">Fotos da parada ↗</a> <span class="url-note">(→ https://www.instagram.com/p/DeJ2hLVFZbO/)</span></p>
+              <p>Foi nessa parada que ela foi <strong>pedida em casamento por Matheus Durante</strong> (<a href="https://www.instagram.com/durantepoeta" target="_blank" rel="noopener">@durantepoeta</a> <span class="url-note">(→ https://www.instagram.com/durantepoeta)</span>) — um momento de festa e de amor no meio da rua que ela ajudou a construir. <a href="https://www.instagram.com/reel/Dd1ooJFRaKM/" target="_blank" rel="noopener">O pedido de casamento ↗</a> <span class="url-note">(→ https://www.instagram.com/reel/Dd1ooJFRaKM/)</span></p>
+            </div>
+          </li>
+                    <li class="rv">
+            <span class="date">21 out · 2026</span>
+            <div>
+              <h4>Ato pela democracia na Ponte Torta — Jundiaí</h4>
+              <p>Presença no ato “Jundiaí e Região pela Democracia”, na Ponte Torta, cartão-postal de Jundiaí — a publicação do dia alcançou <strong>2.488 curtidas e 144 comentários</strong>.</p> No mesmo ciclo de campanha, o “Arrastão da Erika” somou 2.950 curtidas. <a href="https://www.instagram.com/p/DewsVonxZw2/" target="_blank" rel="noopener">Registro do ato ↗</a> <span class="url-note">(→ https://www.instagram.com/p/DewsVonxZw2/)</span></p>
+            </div>
+          </li>
+          <li class="rv">
+            <span class="date">25 nov · 2026</span>
+            <div>
+              <h4>Reconhecimento do FONATRANS — Mês da Consciência Negra</h4>
+              <p>Reconhecida pelo fórum nacional na série “Mulheres e Homens Trans Negras e Negros que abriram caminhos” — reconhecimento público de quem veio antes e de quem está abrindo caminho agora. <a href="https://www.instagram.com/p/DgLIAJykeaF/" target="_blank" rel="noopener">Ver o reconhecimento ↗</a> <span class="url-note">(→ https://www.instagram.com/p/DgLIAJykeaF/)</span></p>
+              <div class="quote">
+                <p>Na legenda, o fórum resume a caminhada de Ever em três palavras — <strong>reflexão, articulação política e iniciativa coletiva</strong> — e celebra um protagonismo que ultrapassa a representatividade e se materializa em organização, participação e transformação social: as palavras que ela assume como a sua filosofia, a força da coletividade, destacadas na seção “O conceito”, no início desta página.</p>
+                <p class="credit">— FONATRANS, legenda do reconhecimento, 25 de novembro de 2026</p>
+              </div>
+            </div>
+          </li>
+        </ul>
+
+        <div class="proofs-head rv">
+          <h3>O acervo em imagens</h3>
+          <p>Parte das provas guardadas por ela nos stories e no arquivo pessoal — das reuniões que organizaram a Parada de Jundiaí ao pedido de casamento — preservadas aqui, com carinho, como documento vivo da trajetória.</p>
+        </div>
+        <div class="proof-grid">
+          <figure class="proof rv">
+            <img src="assets/sesc-ever-oficina.jpg" alt="Ever Maria apresentando a oficina Criando Games para crianças com laptops, no SESC Jundiaí, em novembro de 2024" loading="lazy" />
+            <figcaption><b>SESC Jundiaí · nov/2024</b>Ever apresentando a oficina “Criando Games” para as crianças, no Fim de Semana Geek.</figcaption>
+          </figure>
+          <figure class="proof rv">
+            <img src="assets/sesc-vagas-esgotadas.jpg" alt="Placa da oficina Criando Games, com Ever Ferreira, no SESC Jundiaí, com aviso de vagas esgotadas" loading="lazy" />
+            <figcaption><b>A oficina lotou</b>A placa da oficina “Criando Games”, conduzida por Ever no SESC Jundiaí, com o aviso “VAGAS ESGOTADAS” ao fim do fim de semana — a procura esgotou as vagas da atividade de Ever.</figcaption>
+          </figure>
+          <figure class="proof rv">
+            <img src="assets/ever-jovanna-baby.jpg" alt="Ever Maria ao lado de Jovanna Baby, matriarca do FONATRANS, diante do banner da Oficina Nacional de Letramento Transracial" loading="lazy" />
+            <figcaption><b>Com Jovanna Baby · jun/2026</b>Ever com a matriarca do FONATRANS na abertura da Oficina Nacional de Letramento Transracial, em São Paulo.</figcaption>
+          </figure>
+          <figure class="proof rv">
+            <img src="assets/parada-sp-trio-trans.jpg" alt="Ever Maria no trio trans da 30ª Parada do Orgulho LGBTQIAPN+ de São Paulo, sob a faixa Visibilidade Trans" loading="lazy" />
+            <figcaption><b>30ª Parada de São Paulo · jun/2026</b>Ever no trio elétrico dedicado às pessoas trans na maior parada do país, na Av. Paulista, sob a faixa “VISIBILIDADE TRANS”.</figcaption>
+          </figure>
+          <figure class="proof rv">
+            <img src="assets/placard-maria-da-penha.jpg" alt="Plaquinha com o nome Ever Maria Tobias — FONATRANS sobre o programa do seminário 20 Anos da Lei Maria da Penha, em Brasília" loading="lazy" />
+            <figcaption><b>Nome na mesa · Brasília, ago/2026</b>A plaquinha “Ever Maria Tobias — FONATRANS” sobre o programa oficial do seminário nacional dos 20 anos da Lei Maria da Penha: o nome de Ever impresso como palestrante, representando o fórum em Brasília.</figcaption>
+          </figure>
+          <figure class="proof rv">
+            <img src="assets/tv-gazeta-seminario-es.jpg" alt="Foto da tela da televisão exibindo a reportagem da TV Gazeta sobre o seminário do FONATRANS em Cachoeiro de Itapemirim" loading="lazy" />
+            <figcaption><b>TV aberta · nov/2026</b>A tela da TV com a reportagem da TV Gazeta sobre o seminário do Espírito Santo: “Saímos até em canal aberto de televisão”.</figcaption>
+          </figure>
+          <figure class="proof rv">
+            <img src="assets/parada-reuniao-1.jpg" alt="Ever Maria de vestido vermelho em foto em grupo na 1ª Reunião de organização da parada LGBT Jundiaí, em 7 de maio de 2026, ao lado de três pessoas, duas com crachás" loading="lazy" />
+            <figcaption><b>1ª reunião da Parada · mai/2026</b>Ever de vestido vermelho na foto em grupo da 1ª Reunião de organização da parada LGBT Jundiaí — story de Ever, o registro mais antigo da organização.</figcaption>
+          </figure>
+          <figure class="proof rv">
+            <img src="assets/parada-reuniao-prefeitura.jpg" alt="Colagem de fotos de Ever Maria falando ao microfone na reunião sobre a 21ª Parada, na sala de situação da Prefeitura de Jundiaí, em 13 de agosto de 2026, com a placa Cerimonial PMJ ao fundo" loading="lazy" />
+            <figcaption><b>Na Prefeitura · ago/2026</b>Ever falando ao microfone na reunião da 21ª Parada, na sala de situação da Prefeitura de Jundiaí — post de Ever, foto de @calazanscarol.</figcaption>
+          </figure>
+          <figure class="proof rv">
+            <img src="assets/parada-pedido-casamento.jpg" alt="Mãos entrelaçadas de Ever Maria e Matheus Durante sobre a grade, com a multidão da 21ª Parada de Jundiaí abaixo, no pedido de casamento de setembro de 2026" loading="lazy" />
+            <figcaption><b>O pedido · set/2026</b>As mãos dos dois sobre a grade, com a Parada abaixo — frame do reel do pedido, publicado por Matheus Durante em colaboração com ela.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTATO ============ -->
+    <section class="contact" id="contato">
+      <div class="weave-layer weave"></div>
+      <div class="wrap contact-inner rv">
+        <h2>Estudar, coordenar, <em>ocupar.</em></h2>
+        <p>É isso que este registro documenta: uma travesti negra e filósofa ocupando, com estudo e com prova, os espaços onde a história acontece. Do primeiro registro, as aulas na Ctrl+Play a partir de 2021, ao reconhecimento do FONATRANS em novembro de 2026, é uma linha só — a de quem estuda, coordena e ocupa, sempre em rede: a força da coletividade, do começo ao fim. O trabalho continua sendo acompanhado no Instagram.</p>
+        <a class="handle" href="https://www.instagram.com/evermaria.ferreira" target="_blank" rel="noopener">@evermaria.ferreira</a> <span class="url-note">(→ https://www.instagram.com/evermaria.ferreira)</span>
+      </div>
+    </section>
+
+    <footer>
+      <div class="wrap">
+        <span>Ever Maria · Jundiaí — São Paulo — Brasil</span>
+        <span><a href="https://www.instagram.com/fonatrans.sp" target="_blank" rel="noopener">@fonatrans.sp</a> <span class="url-note">(→ https://www.instagram.com/fonatrans.sp)</span> · <a href="https://www.instagram.com/institutotransverso" target="_blank" rel="noopener">@institutotransverso</a> <span class="url-note">(→ https://www.instagram.com/institutotransverso)</span> · <a href="https://www.linkedin.com/in/evermaria" target="_blank" rel="noopener">LinkedIn</a> <span class="url-note">(→ https://www.linkedin.com/in/evermaria)</span></span>
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        var els = document.querySelectorAll(".rv");
+        function revealAll() { els.forEach(function (e) { e.classList.add("in"); }); }
+        if (!("IntersectionObserver" in window)) { revealAll(); return; }
+        var io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (en) {
+            if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); }
+          });
+        }, { threshold: 0.05, rootMargin: "0px 0px 12% 0px" });
+        els.forEach(function (e) { io.observe(e); });
+        /* Rede de segurança: revela tudo ao fim do tempo limite, mesmo sem rolagem. */
+        setTimeout(revealAll, 1400);
+      })();
+    </script>
+  </body>
+</html>
